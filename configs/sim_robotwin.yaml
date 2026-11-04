@@ -1,0 +1,48 @@
+# @package _global_
+
+defaults:
+  - train
+  - override /task: robotwin_rolling_3cam_384_1e-4
+  - _self_
+
+ckpt: null
+gpu_id: 0
+
+model:
+  load_text_encoder: true
+  skip_dit_load_from_pretrain: true
+  action_dit_pretrained_path: null
+
+EVALUATION:
+  robotwin_root: ${oc.env:ROBOTWIN_ROOT,third_party/RoboTwin}
+  policy_name: rollingwam_policy
+  task_name: null  # null: all tasks; selected: data.selected_task_names; or a name/list
+  task_config: demo_randomized  # manager also accepts both
+  instruction_type: unseen
+  eval_num_episodes: 100
+  output_dir: ./evaluate_results/robotwin/${hydra:runtime.choices.task}/${now:%Y%m%d_%H%M%S_%f}
+
+  num_inference_steps: 10  # must be divisible by model.rolling.window_blocks
+  compile_action_infer: false  # torch.compile joint rolling denoiser; warmup required
+  text_cfg_scale: 1.0
+  negative_prompt: ""
+  timing_enabled: false
+  skip_get_obs_within_replan: true
+  save_imagined_rollouts: false  # save per-episode imagined video mp4s next to the sim recordings
+
+  # Runtime inputs
+  dataset_stats_path: null
+  device: cuda
+
+MULTIRUN:
+  num_gpus: 1
+  max_tasks_per_gpu: 1
+  launch_stagger_seconds: 0
+  min_available_memory_gib: 0  # disabled; set a positive reserve to enable the guard
+
+hydra:
+  job:
+    chdir: false
+  run:
+    dir: .
+  output_subdir: null

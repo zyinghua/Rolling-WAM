@@ -1,5 +1,64 @@
 .DS_Store
 ._*
 Thumbs.db
+**/.DS_Store
+
+# Python bytecode and caches
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Editors
+.idea/
+.vscode/
 *.swp
 *~
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# ML outputs and large local artifacts
+checkpoints/
+/data/
+/datasets/
+logs/
+wandb/
+outputs/
+runs/
+artifacts/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.trt
+
+# Temporary files
+tmp/
+temp/
+*.log
+
+evaluate_results/
+third_party/RoboTwin/assets/*
+!third_party/RoboTwin/assets/_download.py
+third_party/RoboTwin/data/*
+!third_party/RoboTwin/data/process_stuck.py
