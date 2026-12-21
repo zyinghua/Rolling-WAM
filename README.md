@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/hao-dong-711324309/">Hao Dong</a><sup>1</sup> &nbsp;
   <a href="https://scholar.google.com/citations?user=2RCZsUkAAAAJ&amp;hl=en">Celina Shiyu Wang</a><sup>1</sup><br>
   <a href="https://gelev97.github.io/">Ruohai Ge</a><sup>1</sup> &nbsp;
-  Tingyi Yang<sup>1,3</sup> &nbsp;
+  <a href="https://yty101.github.io/">Tingyi Yang</a><sup>1,3</sup> &nbsp;
   <a href="https://basile.be/">Basile Van Hoorick</a><sup>4</sup> &nbsp;
   <a href="https://uscresl.org/principal-investigator/">Gaurav Sukhatme</a><sup>1</sup> &nbsp;
   <a href="https://vitorguizilini.github.io/">Vitor Guizilini</a><sup>4,†</sup> &nbsp;
@@ -240,17 +240,15 @@ Our work is built upon [FastWAM](https://github.com/yuantianyuan01/FastWAM) and 
 ## Citation
 
 ```bibtex
-@misc{zhou2026rollingwamworldactionmodels,
-  title = {Rolling-WAM: World Action Models with Rolling Imagination},
-  author = {Yinghua Zhou and Junjie Ye and Yiqi Zhao and Hao Dong
-            and Celina Shiyu Wang and Ruohai Ge and Tingyi Yang
-            and Basile Van Hoorick and Gaurav Sukhatme
-            and Vitor Guizilini and Yue Wang},
-  year = {2026},
-  eprint = {2609.30247},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.RO},
-  url = {https://arxiv.org/abs/2609.30247}
+@article{zhou2026rollingwam,
+  title={Rolling-WAM: World Action Models with Rolling Imagination},
+  author={Yinghua Zhou and Junjie Ye and Yiqi Zhao and Hao Dong
+          and Celina Shiyu Wang and Ruohai Ge and Tingyi Yang
+          and Basile Van Hoorick and Gaurav Sukhatme
+          and Vitor Guizilini and Yue Wang},
+  journal={arXiv preprint arXiv:2609.30247},
+  year={2026},
+  url={https://arxiv.org/abs/2609.30247}
 }
 ```
 
